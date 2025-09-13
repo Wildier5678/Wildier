@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini sitio web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Sitio Web</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#acerca">Acerca</a>
+      <a href="#horario">Horario</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Sección Inicio -->
+    <section id="inicio" class="section-hero">
+      <div class="intro">
+        <h2>Bienvenido a mi página</h2>
+        <p>Este es un sitio web unificado con toda la información en un solo lugar.</p>
+      </div>
+    </section>
+
+    <!-- Sección Multimedia -->
+    <section id="multimedia" class="card">
+      <h2>Multimedia</h2>
+      <div class="multimedia">
+        <figure>
+          <img src="file:///C:/Users/COMPAQ%20PRESARIO/Desktop/Proyecto%231/img/neymar%20jr.jpg" alt="Neymar Jr">
+          <figcaption>Neymar JR</figcaption>
+        </figure>
+        <figure>
+          <img src="file:///C:/Users/COMPAQ%20PRESARIO/Desktop/Proyecto%231/img/messi.jpg" alt="Lionel Messi">
+          <figcaption>Lionel Messi</figcaption>
+        </figure>
+        <div class="media-row">
+          <video controls>
+            <source src="file:///C:/Users/COMPAQ%20PRESARIO/Desktop/Proyecto%231/Videos/Ahora%20Quien%20(Salsa%20Version).mp4" type="video/mp4">
+            Tu navegador no soporta video.
+          </video>
+          <audio controls>
+            <source src="file:///C:/Users/COMPAQ%20PRESARIO/Desktop/Proyecto%231/Audios/che%20che.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Acerca -->
+    <section id="acerca" class="card">
+      <h2>Acerca de Nosotros</h2>
+      <p>Somos un equipo dedicado a crear páginas web modernas y funcionales. Nuestro objetivo es integrar todo en un solo lugar de manera clara y atractiva.</p>
+    </section>
+
+    <!-- Sección Horario -->
+    <section id="horario" class="card">
+      <h2>Horario Semanal</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Día</th>
+            <th>Materia</th>
+            <th>Hora</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lunes</td>
+            <td>Matemáticas</td>
+            <td>8:00 - 10:00</td>
+          </tr>
+          <tr>
+            <td>Martes</td>
+            <td>Física</td>
+            <td>10:00 - 12:00</td>
+          </tr>
+          <tr>
+            <td>Miércoles</td>
+            <td>Programación</td>
+            <td>2:00 - 4:00</td>
+          </tr>
+          <tr>
+            <td>Jueves</td>
+            <td>Historia</td>
+            <td>8:00 - 10:00</td>
+          </tr>
+          <tr>
+            <td>Viernes</td>
+            <td>Inglés</td>
+            <td>10:00 - 12:00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="genero">Género:</label>
+        <select id="genero" name="genero" required>
+          <option value="">-- Selecciona tu género --</option>
+          <option value="masculino">Masculino</option>
+          <option value="femenino">Femenino</option>
+          <option value="otro">Otro</option>
+          <option value="prefiero-no-decirlo">Prefiero no decirlo</option>
+        </select>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Sitio Web - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
+
